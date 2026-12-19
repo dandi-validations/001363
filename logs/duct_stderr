@@ -1,0 +1,300 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:56:24,018 [    INFO] Validating 268 files
+2026-12-19 12:56:32,503 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,240 [    INFO] [1/268] sub-BH677/sub-BH677_ses-20250903T142439.nwb: 1 issue
+2026-12-19 12:56:33,311 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,699 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,713 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,778 [    INFO] [2/268] sub-BH677/sub-BH677_ses-20250903T145205.nwb: 1 issue
+2026-12-19 12:56:33,817 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,865 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:33,961 [    INFO] [3/268] sub-BH677/sub-BH677_ses-20250903T150357.nwb: 1 issue
+2026-12-19 12:56:34,143 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:56:34,303 [    INFO] [4/268] sub-BH677/sub-BH677_ses-20250903T144757.nwb: 1 issue
+2026-12-19 12:56:34,340 [    INFO] [5/268] sub-BH677/sub-BH677_ses-20250903T142007.nwb: 1 issue
+2026-12-19 12:56:34,476 [    INFO] [6/268] sub-BH677/sub-BH677_ses-20250903T144329.nwb: 1 issue
+2026-12-19 12:56:34,620 [    INFO] [7/268] sub-BH677/sub-BH677_ses-20250903T151722.nwb: 1 issue
+2026-12-19 12:56:34,754 [    INFO] [8/268] sub-BH677/sub-BH677_ses-20250911T230737.nwb: 1 issue
+2026-12-19 12:56:35,419 [    INFO] [9/268] sub-BH677/sub-BH677_ses-20250911T230348.nwb: 1 issue
+2026-12-19 12:56:35,891 [    INFO] [10/268] sub-BH677/sub-BH677_ses-20250903T143728.nwb: 1 issue
+2026-12-19 12:56:35,905 [    INFO] [11/268] sub-BH677/sub-BH677_ses-20250903T143030.nwb: 1 issue
+2026-12-19 12:56:36,440 [    INFO] [12/268] sub-BH677/sub-BH677_ses-20250903T151109.nwb: 1 issue
+2026-12-19 12:56:36,662 [    INFO] [13/268] sub-BH677/sub-BH677_ses-20250903T145629.nwb: 1 issue
+2026-12-19 12:56:36,684 [    INFO] [14/268] sub-BH677/sub-BH677_ses-20250903T152412.nwb: 1 issue
+2026-12-19 12:56:36,733 [    INFO] [15/268] sub-BH672/sub-BH672_ses-20250512T191200_ecephys.nwb: 1 issue
+2026-12-19 12:56:36,925 [    INFO] [16/268] sub-BH672/sub-BH672_ses-20250603T180700_ecephys.nwb: 1 issue
+2026-12-19 12:56:37,477 [    INFO] [17/268] sub-BH672/sub-BH672_ses-20250512T221700_ecephys.nwb: 1 issue
+2026-12-19 12:56:37,905 [    INFO] [18/268] sub-BH672/sub-BH672_ses-20250512T223800_ecephys.nwb: 1 issue
+2026-12-19 12:56:37,950 [    INFO] [19/268] sub-BH672/sub-BH672_ses-20250512T215300_ecephys.nwb: 1 issue
+2026-12-19 12:56:38,336 [    INFO] [20/268] sub-BH672/sub-BH672_ses-20250603T174600_ecephys.nwb: 1 issue
+2026-12-19 12:56:38,693 [    INFO] [21/268] sub-BH672/sub-BH672_ses-20250603T183900_ecephys.nwb: 1 issue
+2026-12-19 12:56:38,924 [    INFO] [22/268] sub-BH672/sub-BH672_ses-20250603T191100_ecephys.nwb: 1 issue
+2026-12-19 12:56:39,060 [    INFO] [23/268] sub-BH672/sub-BH672_ses-20250603T173000_ecephys.nwb: 1 issue
+2026-12-19 12:56:39,188 [    INFO] [24/268] sub-BH672/sub-BH672_ses-20250512T212700_ecephys.nwb: 1 issue
+2026-12-19 12:56:39,596 [    INFO] [25/268] sub-BH672/sub-BH672_ses-20250602T160500_ecephys.nwb: 1 issue
+2026-12-19 12:56:40,008 [    INFO] [26/268] sub-BH672/sub-BH672_ses-20250602T154500_ecephys.nwb: 1 issue
+2026-12-19 12:56:40,153 [    INFO] [27/268] sub-BH672/sub-BH672_ses-20250602T161800_ecephys.nwb: 1 issue
+2026-12-19 12:56:40,463 [    INFO] [28/268] sub-BH672/sub-BH672_ses-20250512T230600_ecephys.nwb: 1 issue
+2026-12-19 12:56:40,841 [    INFO] [29/268] sub-BH672/sub-BH672_ses-20250512T233600_ecephys.nwb: 1 issue
+2026-12-19 12:56:40,971 [    INFO] [30/268] sub-BH672/sub-BH672_ses-20250603T170200_ecephys.nwb: 1 issue
+2026-12-19 12:56:41,173 [    INFO] [31/268] sub-BH672/sub-BH672_ses-20250512T225600_ecephys.nwb: 1 issue
+2026-12-19 12:56:41,325 [    INFO] [32/268] sub-BH672/sub-BH672_ses-20250512T211800_ecephys.nwb: 1 issue
+2026-12-19 12:56:41,599 [    INFO] [33/268] sub-BH672/sub-BH672_ses-20250603T164500_ecephys.nwb: 1 issue
+2026-12-19 12:56:42,152 [    INFO] [34/268] sub-BH672/sub-BH672_ses-20250603T162400_ecephys.nwb: 1 issue
+2026-12-19 12:56:42,303 [    INFO] [35/268] sub-BH672/sub-BH672_ses-20250512T231800_ecephys.nwb: 1 issue
+2026-12-19 12:56:42,499 [    INFO] [36/268] sub-BH672/sub-BH672_ses-20250603T181800_ecephys.nwb: 1 issue
+2026-12-19 12:56:42,826 [    INFO] [37/268] sub-BH672/sub-BH672_ses-20250602T155700_ecephys.nwb: 1 issue
+2026-12-19 12:56:42,910 [    INFO] [38/268] sub-BH672/sub-BH672_ses-20250603T192400_ecephys.nwb: 1 issue
+2026-12-19 12:56:43,254 [    INFO] [39/268] sub-BH672/sub-BH672_ses-20250512T224700_ecephys.nwb: 1 issue
+2026-12-19 12:56:43,450 [    INFO] [40/268] sub-BH672/sub-BH672_ses-20250512T232900_ecephys.nwb: 1 issue
+2026-12-19 12:56:43,665 [    INFO] [41/268] sub-BH672/sub-BH672_ses-20250512T214000_ecephys.nwb: 1 issue
+2026-12-19 12:56:44,163 [    INFO] [42/268] sub-BH672/sub-BH672_ses-20250512T220700_ecephys.nwb: 1 issue
+2026-12-19 12:56:44,459 [    INFO] [43/268] sub-BH625/sub-BH625_ses-20241206T203504_ecephys.nwb: OK
+2026-12-19 12:56:44,597 [    INFO] [44/268] sub-BH625/sub-BH625_ses-20241206T171750_ecephys.nwb: OK
+2026-12-19 12:56:44,909 [    INFO] [45/268] sub-BH625/sub-BH625_ses-20241206T181131_ecephys.nwb: OK
+2026-12-19 12:56:45,187 [    INFO] [46/268] sub-BH625/sub-BH625_ses-20241206T201624_ecephys.nwb: OK
+2026-12-19 12:56:45,556 [    INFO] [47/268] sub-BH625/sub-BH625_ses-20241206T173511_ecephys.nwb: OK
+2026-12-19 12:56:45,837 [    INFO] [48/268] sub-BH625/sub-BH625_ses-20241206T211421_ecephys.nwb: OK
+2026-12-19 12:56:45,898 [    INFO] [49/268] sub-BH625/sub-BH625_ses-20241206T195713_ecephys.nwb: OK
+2026-12-19 12:56:46,273 [    INFO] [50/268] sub-BH625/sub-BH625_ses-20241206T175258_ecephys.nwb: OK
+2026-12-19 12:56:46,700 [    INFO] [51/268] sub-BH625/sub-BH625_ses-20241206T193900_ecephys.nwb: OK
+2026-12-19 12:56:46,898 [    INFO] [52/268] sub-BH625/sub-BH625_ses-20241206T165513_ecephys.nwb: OK
+2026-12-19 12:56:47,538 [    INFO] [53/268] sub-BH625/sub-BH625_ses-20241206T205339_ecephys.nwb: OK
+2026-12-19 12:56:47,664 [    INFO] [54/268] sub-BH625/sub-BH625_ses-20241206T183243_ecephys.nwb: OK
+2026-12-19 12:56:47,923 [    INFO] [55/268] sub-BH703/sub-BH703_ses-20250917T143429.nwb: 1 issue
+2026-12-19 12:56:48,031 [    INFO] [56/268] sub-BH625/sub-BH625_ses-20241206T185716_ecephys.nwb: OK
+2026-12-19 12:56:48,065 [    INFO] [57/268] sub-BH703/sub-BH703_ses-20250917T153833.nwb: 1 issue
+2026-12-19 12:56:48,342 [    INFO] [58/268] sub-BH703/sub-BH703_ses-20250917T141848.nwb: 1 issue
+2026-12-19 12:56:48,867 [    INFO] [59/268] sub-BH703/sub-BH703_ses-20250917T145521.nwb: 1 issue
+2026-12-19 12:56:49,101 [    INFO] [60/268] sub-BH703/sub-BH703_ses-20250917T154248.nwb: 1 issue
+2026-12-19 12:56:49,402 [    INFO] [61/268] sub-BH703/sub-BH703_ses-20250917T135913.nwb: 1 issue
+2026-12-19 12:56:49,562 [    INFO] [62/268] sub-BH703/sub-BH703_ses-20250917T133827.nwb: 1 issue
+2026-12-19 12:56:49,922 [    INFO] [63/268] sub-BH703/sub-BH703_ses-20250917T155327.nwb: 1 issue
+2026-12-19 12:56:50,269 [    INFO] [64/268] sub-BH703/sub-BH703_ses-20250917T150516.nwb: 1 issue
+2026-12-19 12:56:50,394 [    INFO] [65/268] sub-BH703/sub-BH703_ses-20250917T152339.nwb: 1 issue
+2026-12-19 12:56:50,459 [    INFO] [66/268] sub-BH703/sub-BH703_ses-20250917T152858.nwb: 1 issue
+2026-12-19 12:56:50,927 [    INFO] [67/268] sub-BH703/sub-BH703_ses-20250917T134548.nwb: 1 issue
+2026-12-19 12:56:51,004 [    INFO] [68/268] sub-BH703/sub-BH703_ses-20250917T154659.nwb: 1 issue
+2026-12-19 12:56:51,397 [    INFO] [69/268] sub-BH703/sub-BH703_ses-20250917T135151.nwb: 1 issue
+2026-12-19 12:56:51,721 [    INFO] [70/268] sub-BH703/sub-BH703_ses-20250917T151923.nwb: 1 issue
+2026-12-19 12:56:51,864 [    INFO] [71/268] sub-BH695/sub-BH695_ses-20250913T000944.nwb: 1 issue
+2026-12-19 12:56:52,385 [    INFO] [72/268] sub-BH695/sub-BH695_ses-20250913T001742.nwb: 1 issue
+2026-12-19 12:56:52,577 [    INFO] [73/268] sub-BH695/sub-BH695_ses-20250913T001405.nwb: 1 issue
+2026-12-19 12:56:52,592 [    INFO] [74/268] sub-BH695/sub-BH695_ses-20250913T195921.nwb: 1 issue
+2026-12-19 12:56:52,870 [    INFO] [75/268] sub-BH695/sub-BH695_ses-20250913T201433.nwb: 1 issue
+2026-12-19 12:56:53,172 [    INFO] [76/268] sub-BH695/sub-BH695_ses-20250913T122409.nwb: 1 issue
+2026-12-19 12:56:53,415 [    INFO] [77/268] sub-BH695/sub-BH695_ses-20250913T121457.nwb: 1 issue
+2026-12-19 12:56:53,827 [    INFO] [78/268] sub-BH695/sub-BH695_ses-20250913T200858.nwb: 1 issue
+2026-12-19 12:56:53,870 [    INFO] [79/268] sub-BH695/sub-BH695_ses-20250913T205019.nwb: 1 issue
+2026-12-19 12:56:54,418 [    INFO] [80/268] sub-BH695/sub-BH695_ses-20250913T121828.nwb: 1 issue
+2026-12-19 12:56:54,681 [    INFO] [81/268] sub-BH695/sub-BH695_ses-20250913T121152.nwb: 1 issue
+2026-12-19 12:56:54,797 [    INFO] [82/268] sub-BH695/sub-BH695_ses-20250913T120822.nwb: 1 issue
+2026-12-19 12:56:54,911 [    INFO] [83/268] sub-BH695/sub-BH695_ses-20250913T083403.nwb: 1 issue
+2026-12-19 12:56:55,247 [    INFO] [84/268] sub-BH695/sub-BH695_ses-20250913T083827.nwb: 1 issue
+2026-12-19 12:56:55,529 [    INFO] [85/268] sub-BH671/sub-BH671_ses-20250512T111700_ecephys.nwb: 1 issue
+2026-12-19 12:56:55,909 [    INFO] [86/268] sub-BH671/sub-BH671_ses-20250512T193000_ecephys.nwb: 1 issue
+2026-12-19 12:56:55,996 [    INFO] [87/268] sub-BH671/sub-BH671_ses-20250512T180800_ecephys.nwb: 1 issue
+2026-12-19 12:56:56,428 [    INFO] [88/268] sub-BH671/sub-BH671_ses-20250512T102600_ecephys.nwb: 1 issue
+2026-12-19 12:56:56,632 [    INFO] [89/268] sub-BH671/sub-BH671_ses-20250512T193700_ecephys.nwb: 1 issue
+2026-12-19 12:56:56,900 [    INFO] [90/268] sub-BH671/sub-BH671_ses-20250512T103800_ecephys.nwb: 1 issue
+2026-12-19 12:56:57,036 [    INFO] [91/268] sub-BH671/sub-BH671_ses-20250512T184700_ecephys.nwb: 1 issue
+2026-12-19 12:56:57,390 [    INFO] [92/268] sub-BH671/sub-BH671_ses-20250512T200000_ecephys.nwb: 1 issue
+2026-12-19 12:56:57,522 [    INFO] [93/268] sub-BH671/sub-BH671_ses-20250512T100900_ecephys.nwb: 1 issue
+2026-12-19 12:56:57,993 [    INFO] [94/268] sub-BH671/sub-BH671_ses-20250512T185400_ecephys.nwb: 1 issue
+2026-12-19 12:56:58,141 [    INFO] [95/268] sub-BH671/sub-BH671_ses-20250512T203600_ecephys.nwb: 1 issue
+2026-12-19 12:56:58,409 [    INFO] [96/268] sub-BH671/sub-BH671_ses-20250512T202700_ecephys.nwb: 1 issue
+2026-12-19 12:56:58,760 [    INFO] [97/268] sub-BH671/sub-BH671_ses-20250512T183100_ecephys.nwb: 1 issue
+2026-12-19 12:56:59,079 [    INFO] [98/268] sub-BH671/sub-BH671_ses-20250512T195200_ecephys.nwb: 1 issue
+2026-12-19 12:56:59,302 [    INFO] [99/268] sub-BH627/sub-BH627_ses-20250124T223320_ecephys.nwb: OK
+2026-12-19 12:56:59,822 [    INFO] [100/268] sub-BH627/sub-BH627_ses-20250124T203020_ecephys.nwb: OK
+2026-12-19 12:56:59,958 [    INFO] [101/268] sub-BH627/sub-BH627_ses-20250124T210509_ecephys.nwb: OK
+2026-12-19 12:57:00,331 [    INFO] [102/268] sub-BH627/sub-BH627_ses-20250124T204736_ecephys.nwb: OK
+2026-12-19 12:57:00,477 [    INFO] [103/268] sub-BH627/sub-BH627_ses-20250124T201257_ecephys.nwb: OK
+2026-12-19 12:57:00,874 [    INFO] [104/268] sub-BH627/sub-BH627_ses-20250124T214032_ecephys.nwb: OK
+2026-12-19 12:57:01,023 [    INFO] [105/268] sub-BH627/sub-BH627_ses-20250124T221554_ecephys.nwb: OK
+2026-12-19 12:57:01,305 [    INFO] [106/268] sub-BH627/sub-BH627_ses-20250124T225221_ecephys.nwb: OK
+2026-12-19 12:57:01,426 [    INFO] [107/268] sub-BH627/sub-BH627_ses-20250124T215817_ecephys.nwb: OK
+2026-12-19 12:57:02,063 [    INFO] [108/268] sub-BH633/sub-BH633_ses-20250131T160056_ecephys.nwb: OK
+2026-12-19 12:57:02,192 [    INFO] [109/268] sub-BH633/sub-BH633_ses-20250131T171100_ecephys.nwb: OK
+2026-12-19 12:57:02,446 [    INFO] [110/268] sub-BH633/sub-BH633_ses-20250131T190304_ecephys.nwb: OK
+2026-12-19 12:57:02,525 [    INFO] [111/268] sub-BH633/sub-BH633_ses-20250131T180546_ecephys.nwb: OK
+2026-12-19 12:57:03,070 [    INFO] [112/268] sub-BH633/sub-BH633_ses-20250131T172926_ecephys.nwb: OK
+2026-12-19 12:57:03,459 [    INFO] [113/268] sub-BH633/sub-BH633_ses-20250131T194200_ecephys.nwb: OK
+2026-12-19 12:57:03,513 [    INFO] [114/268] sub-BH633/sub-BH633_ses-20250131T184547_ecephys.nwb: OK
+2026-12-19 12:57:03,606 [    INFO] [115/268] sub-BH633/sub-BH633_ses-20250131T163635_ecephys.nwb: OK
+2026-12-19 12:57:04,124 [    INFO] [116/268] sub-BH633/sub-BH633_ses-20250131T192045_ecephys.nwb: OK
+2026-12-19 12:57:04,407 [    INFO] [117/268] sub-BH633/sub-BH633_ses-20250131T174816_ecephys.nwb: OK
+2026-12-19 12:57:04,736 [    INFO] [118/268] sub-BH633/sub-BH633_ses-20250131T161812_ecephys.nwb: OK
+2026-12-19 12:57:04,930 [    INFO] [119/268] sub-BH633/sub-BH633_ses-20250131T165359_ecephys.nwb: OK
+2026-12-19 12:57:05,335 [    INFO] [120/268] sub-BH633/sub-BH633_ses-20250131T182259_ecephys.nwb: OK
+2026-12-19 12:57:05,623 [    INFO] [121/268] sub-BH680/sub-BH680_ses-20250626T170200_ecephys.nwb: 1 issue
+2026-12-19 12:57:05,749 [    INFO] [122/268] sub-BH680/sub-BH680_ses-20250626T180300_ecephys.nwb: 1 issue
+2026-12-19 12:57:05,853 [    INFO] [123/268] sub-BH680/sub-BH680_ses-20250626T160900_ecephys.nwb: 1 issue
+2026-12-19 12:57:06,176 [    INFO] [124/268] sub-BH680/sub-BH680_ses-20250626T174100_ecephys.nwb: 1 issue
+2026-12-19 12:57:06,484 [    INFO] [125/268] sub-BH680/sub-BH680_ses-20250626T164400_ecephys.nwb: 1 issue
+2026-12-19 12:57:06,983 [    INFO] [126/268] sub-BH680/sub-BH680_ses-20250721T130400_ecephys.nwb: 1 issue
+2026-12-19 12:57:07,135 [    INFO] [127/268] sub-BH680/sub-BH680_ses-20250626T172600_ecephys.nwb: 1 issue
+2026-12-19 12:57:07,457 [    INFO] [128/268] sub-BH680/sub-BH680_ses-20250626T171600_ecephys.nwb: 1 issue
+2026-12-19 12:57:07,689 [    INFO] [129/268] sub-BH680/sub-BH680_ses-20250626T162400_ecephys.nwb: 1 issue
+2026-12-19 12:57:07,803 [    INFO] [130/268] sub-BH680/sub-BH680_ses-20250626T163500_ecephys.nwb: 1 issue
+2026-12-19 12:57:08,003 [    INFO] [131/268] sub-BH680/sub-BH680_ses-20250626T164800_ecephys.nwb: 1 issue
+2026-12-19 12:57:08,260 [    INFO] [132/268] sub-BH680/sub-BH680_ses-20250626T171100_ecephys.nwb: 1 issue
+2026-12-19 12:57:08,612 [    INFO] [133/268] sub-BH680/sub-BH680_ses-20250626T173500_ecephys.nwb: 1 issue
+2026-12-19 12:57:09,173 [    INFO] [134/268] sub-BH680/sub-BH680_ses-20250626T161400_ecephys.nwb: 1 issue
+2026-12-19 12:57:09,404 [    INFO] [135/268] sub-BH680/sub-BH680_ses-20250626T174600_ecephys.nwb: 1 issue
+2026-12-19 12:57:09,435 [    INFO] [136/268] sub-BH673/sub-BH673_ses-20250609T201100_ecephys.nwb: 1 issue
+2026-12-19 12:57:09,760 [    INFO] [137/268] sub-BH673/sub-BH673_ses-20250606T141400_ecephys.nwb: 1 issue
+2026-12-19 12:57:09,833 [    INFO] [138/268] sub-BH673/sub-BH673_ses-20250609T200100_ecephys.nwb: 1 issue
+2026-12-19 12:57:09,964 [    INFO] [139/268] sub-BH673/sub-BH673_ses-20250606T134900_ecephys.nwb: 1 issue
+2026-12-19 12:57:10,336 [    INFO] [140/268] sub-BH673/sub-BH673_ses-20250609T194900_ecephys.nwb: 1 issue
+2026-12-19 12:57:10,691 [    INFO] [141/268] sub-BH673/sub-BH673_ses-20250609T194000_ecephys.nwb: 1 issue
+2026-12-19 12:57:11,273 [    INFO] [142/268] sub-BH673/sub-BH673_ses-20250606T171600_ecephys.nwb: 1 issue
+2026-12-19 12:57:11,444 [    INFO] [143/268] sub-BH673/sub-BH673_ses-20250609T182600_ecephys.nwb: 1 issue
+2026-12-19 12:57:11,650 [    INFO] [144/268] sub-BH673/sub-BH673_ses-20250606T170700_ecephys.nwb: 1 issue
+2026-12-19 12:57:11,760 [    INFO] [145/268] sub-BH673/sub-BH673_ses-20250609T190600_ecephys.nwb: 1 issue
+2026-12-19 12:57:11,911 [    INFO] [146/268] sub-BH673/sub-BH673_ses-20250609T192900_ecephys.nwb: 1 issue
+2026-12-19 12:57:12,053 [    INFO] [147/268] sub-BH673/sub-BH673_ses-20250604T142200_ecephys.nwb: 1 issue
+2026-12-19 12:57:12,376 [    INFO] [148/268] sub-BH673/sub-BH673_ses-20250609T191800_ecephys.nwb: 1 issue
+2026-12-19 12:57:12,839 [    INFO] [149/268] sub-BH673/sub-BH673_ses-20250609T202200_ecephys.nwb: 1 issue
+2026-12-19 12:57:13,317 [    INFO] [150/268] sub-BH678/sub-BH678_ses-20250912T000253.nwb: 1 issue
+2026-12-19 12:57:13,619 [    INFO] [151/268] sub-BH678/sub-BH678_ses-20250911T232357.nwb: 1 issue
+2026-12-19 12:57:13,619 [    INFO] [152/268] sub-BH678/sub-BH678_ses-20250911T231629.nwb: 1 issue
+2026-12-19 12:57:13,861 [    INFO] [153/268] sub-BH678/sub-BH678_ses-20250911T235118.nwb: 1 issue
+2026-12-19 12:57:13,914 [    INFO] [154/268] sub-BH678/sub-BH678_ses-20250911T235908.nwb: 1 issue
+2026-12-19 12:57:14,045 [    INFO] [155/268] sub-BH678/sub-BH678_ses-20250911T232052.nwb: 1 issue
+2026-12-19 12:57:14,404 [    INFO] [156/268] sub-BH678/sub-BH678_ses-20250911T231202.nwb: 1 issue
+2026-12-19 12:57:14,794 [    INFO] [157/268] sub-BH678/sub-BH678_ses-20250911T233812.nwb: 1 issue
+2026-12-19 12:57:15,204 [    INFO] [158/268] sub-BH678/sub-BH678_ses-20250911T234242.nwb: 1 issue
+2026-12-19 12:57:15,532 [    INFO] [159/268] sub-BH678/sub-BH678_ses-20250911T232747.nwb: 1 issue
+2026-12-19 12:57:15,692 [    INFO] [160/268] sub-BH678/sub-BH678_ses-20250911T233437.nwb: 1 issue
+2026-12-19 12:57:15,871 [    INFO] [161/268] sub-BH678/sub-BH678_ses-20250911T234734.nwb: 1 issue
+2026-12-19 12:57:15,976 [    INFO] [162/268] sub-BH678/sub-BH678_ses-20250911T235430.nwb: 1 issue
+2026-12-19 12:57:16,049 [    INFO] [163/268] sub-BH678/sub-BH678_ses-20250911T233035.nwb: 1 issue
+2026-12-19 12:57:16,383 [    INFO] [164/268] sub-BH675/sub-BH675_ses-20250717T223600_ecephys.nwb: 1 issue
+2026-12-19 12:57:16,845 [    INFO] [165/268] sub-BH675/sub-BH675_ses-20250717T221200_ecephys.nwb: 1 issue
+2026-12-19 12:57:17,308 [    INFO] [166/268] sub-BH675/sub-BH675_ses-20250717T220100_ecephys.nwb: 1 issue
+2026-12-19 12:57:17,477 [    INFO] [167/268] sub-BH675/sub-BH675_ses-20250718T141900_ecephys.nwb: 1 issue
+2026-12-19 12:57:17,830 [    INFO] [168/268] sub-BH675/sub-BH675_ses-20250720T005600_ecephys.nwb: 1 issue
+2026-12-19 12:57:17,900 [    INFO] [169/268] sub-BH675/sub-BH675_ses-20250720T004800_ecephys.nwb: 1 issue
+2026-12-19 12:57:18,206 [    INFO] [170/268] sub-BH675/sub-BH675_ses-20250719T235800_ecephys.nwb: 1 issue
+2026-12-19 12:57:18,322 [    INFO] [171/268] sub-BH675/sub-BH675_ses-20250717T221900_ecephys.nwb: 1 issue
+2026-12-19 12:57:18,563 [    INFO] [172/268] sub-BH675/sub-BH675_ses-20250721T124700_ecephys.nwb: 1 issue
+2026-12-19 12:57:18,903 [    INFO] [173/268] sub-BH675/sub-BH675_ses-20250717T215000_ecephys.nwb: 1 issue
+2026-12-19 12:57:19,360 [    INFO] [174/268] sub-BH675/sub-BH675_ses-20250717T222700_ecephys.nwb: 1 issue
+2026-12-19 12:57:19,625 [    INFO] [175/268] sub-BH675/sub-BH675_ses-20250718T145900_ecephys.nwb: 1 issue
+2026-12-19 12:57:19,917 [    INFO] [176/268] sub-BH675/sub-BH675_ses-20250717T214400_ecephys.nwb: 1 issue
+2026-12-19 12:57:19,961 [    INFO] [177/268] sub-BH675/sub-BH675_ses-20250718T150300_ecephys.nwb: 1 issue
+2026-12-19 12:57:20,184 [    INFO] [178/268] sub-BH675/sub-BH675_ses-20250719T151700_ecephys.nwb: 1 issue
+2026-12-19 12:57:20,446 [    INFO] [179/268] sub-BH674/sub-BH674_ses-20250627T164000_ecephys.nwb: 1 issue
+2026-12-19 12:57:20,661 [    INFO] [180/268] sub-BH674/sub-BH674_ses-20250627T174800_ecephys.nwb: 1 issue
+2026-12-19 12:57:21,010 [    INFO] [181/268] sub-BH674/sub-BH674_ses-20250627T171100_ecephys.nwb: 1 issue
+2026-12-19 12:57:21,411 [    INFO] [182/268] sub-BH674/sub-BH674_ses-20250627T163400_ecephys.nwb: 1 issue
+2026-12-19 12:57:21,679 [    INFO] [183/268] sub-BH674/sub-BH674_ses-20250721T125200_ecephys.nwb: 1 issue
+2026-12-19 12:57:21,952 [    INFO] [184/268] sub-BH674/sub-BH674_ses-20250627T164600_ecephys.nwb: 1 issue
+2026-12-19 12:57:22,253 [    INFO] [185/268] sub-BH674/sub-BH674_ses-20250627T170500_ecephys.nwb: 1 issue
+2026-12-19 12:57:22,310 [    INFO] [186/268] sub-BH674/sub-BH674_ses-20250627T165200_ecephys.nwb: 1 issue
+2026-12-19 12:57:22,415 [    INFO] [187/268] sub-BH674/sub-BH674_ses-20250627T162300_ecephys.nwb: 1 issue
+2026-12-19 12:57:22,714 [    INFO] [188/268] sub-BH674/sub-BH674_ses-20250627T172700_ecephys.nwb: 1 issue
+2026-12-19 12:57:23,089 [    INFO] [189/268] sub-BH674/sub-BH674_ses-20250627T173800_ecephys.nwb: 1 issue
+2026-12-19 12:57:23,569 [    INFO] [190/268] sub-BH674/sub-BH674_ses-20250627T154200_ecephys.nwb: 1 issue
+2026-12-19 12:57:23,921 [    INFO] [191/268] sub-BH674/sub-BH674_ses-20250627T171900_ecephys.nwb: 1 issue
+2026-12-19 12:57:24,201 [    INFO] [192/268] sub-BH674/sub-BH674_ses-20250627T160600_ecephys.nwb: 1 issue
+2026-12-19 12:57:24,360 [    INFO] [193/268] sub-BH674/sub-BH674_ses-20250627T175300_ecephys.nwb: 1 issue
+2026-12-19 12:57:24,559 [    INFO] [194/268] sub-BH694/sub-BH694_ses-20250912T235749.nwb: 1 issue
+2026-12-19 12:57:24,683 [    INFO] [195/268] sub-BH694/sub-BH694_ses-20250912T235123.nwb: 1 issue
+2026-12-19 12:57:24,854 [    INFO] [196/268] sub-BH694/sub-BH694_ses-20250912T234049.nwb: 1 issue
+2026-12-19 12:57:25,275 [    INFO] [197/268] sub-BH694/sub-BH694_ses-20250912T232038.nwb: 1 issue
+2026-12-19 12:57:25,666 [    INFO] [198/268] sub-BH694/sub-BH694_ses-20250912T232303.nwb: 1 issue
+2026-12-19 12:57:25,862 [    INFO] [199/268] sub-BH694/sub-BH694_ses-20250912T233045.nwb: 1 issue
+2026-12-19 12:57:26,250 [    INFO] [200/268] sub-BH694/sub-BH694_ses-20250912T233745.nwb: 1 issue
+2026-12-19 12:57:26,435 [    INFO] [201/268] sub-BH694/sub-BH694_ses-20250912T233400.nwb: 1 issue
+2026-12-19 12:57:26,637 [    INFO] [202/268] sub-BH694/sub-BH694_ses-20250913T000513.nwb: 1 issue
+2026-12-19 12:57:26,801 [    INFO] [203/268] sub-BH694/sub-BH694_ses-20250912T234500.nwb: 1 issue
+2026-12-19 12:57:26,934 [    INFO] [204/268] sub-BH694/sub-BH694_ses-20250912T235435.nwb: 1 issue
+2026-12-19 12:57:27,344 [    INFO] [205/268] sub-BH694/sub-BH694_ses-20250913T000148.nwb: 1 issue
+2026-12-19 12:57:27,669 [    INFO] [206/268] sub-BH694/sub-BH694_ses-20250912T234820.nwb: 1 issue
+2026-12-19 12:57:28,009 [    INFO] [207/268] sub-BH694/sub-BH694_ses-20250912T232656.nwb: 1 issue
+2026-12-19 12:57:28,209 [    INFO] [208/268] sub-BH670/sub-BH670_ses-20250505T134500_ecephys.nwb: 1 issue
+2026-12-19 12:57:28,478 [    INFO] [209/268] sub-BH670/sub-BH670_ses-20250606T174000_ecephys.nwb: 1 issue
+2026-12-19 12:57:28,651 [    INFO] [210/268] sub-BH670/sub-BH670_ses-20250609T180500_ecephys.nwb: 1 issue
+2026-12-19 12:57:28,755 [    INFO] [211/268] sub-BH670/sub-BH670_ses-20250606T161500_ecephys.nwb: 1 issue
+2026-12-19 12:57:29,029 [    INFO] [212/268] sub-BH670/sub-BH670_ses-20250505T144100_ecephys.nwb: 1 issue
+2026-12-19 12:57:29,470 [    INFO] [213/268] sub-BH670/sub-BH670_ses-20250606T144100_ecephys.nwb: 1 issue
+2026-12-19 12:57:29,845 [    INFO] [214/268] sub-BH670/sub-BH670_ses-20250510T121500_ecephys.nwb: 1 issue
+2026-12-19 12:57:30,129 [    INFO] [215/268] sub-BH670/sub-BH670_ses-20250609T185800_ecephys.nwb: 1 issue
+2026-12-19 12:57:30,462 [    INFO] [216/268] sub-BH670/sub-BH670_ses-20250606T142700_ecephys.nwb: 1 issue
+2026-12-19 12:57:30,580 [    INFO] [217/268] sub-BH670/sub-BH670_ses-20250606T155900_ecephys.nwb: 1 issue
+2026-12-19 12:57:30,632 [    INFO] [218/268] sub-BH670/sub-BH670_ses-20250510T122700_ecephys.nwb: 1 issue
+2026-12-19 12:57:30,874 [    INFO] [219/268] sub-BH670/sub-BH670_ses-20250505T142600_ecephys.nwb: 1 issue
+2026-12-19 12:57:31,129 [    INFO] [220/268] sub-BH670/sub-BH670_ses-20250505T141700_ecephys.nwb: 1 issue
+2026-12-19 12:57:31,511 [    INFO] [221/268] sub-BH670/sub-BH670_ses-20250505T133400_ecephys.nwb: 1 issue
+2026-12-19 12:57:31,797 [    INFO] [222/268] sub-BH670/sub-BH670_ses-20250606T163400_ecephys.nwb: 1 issue
+2026-12-19 12:57:32,426 [    INFO] [223/268] sub-BH670/sub-BH670_ses-20250609T204600_ecephys.nwb: 1 issue
+2026-12-19 12:57:32,679 [    INFO] [224/268] sub-BH670/sub-BH670_ses-20250510T133800_ecephys.nwb: 1 issue
+2026-12-19 12:57:32,922 [    INFO] [225/268] sub-BH670/sub-BH670_ses-20250606T153300_ecephys.nwb: 1 issue
+2026-12-19 12:57:32,997 [    INFO] [226/268] sub-BH670/sub-BH670_ses-20250609T212700_ecephys.nwb: 1 issue
+2026-12-19 12:57:33,062 [    INFO] [227/268] sub-BH670/sub-BH670_ses-20250505T140600_ecephys.nwb: 1 issue
+2026-12-19 12:57:33,553 [    INFO] [228/268] sub-BH670/sub-BH670_ses-20250505T143500_ecephys.nwb: 1 issue
+2026-12-19 12:57:33,907 [    INFO] [229/268] sub-BH670/sub-BH670_ses-20250609T181500_ecephys.nwb: 1 issue
+2026-12-19 12:57:34,183 [    INFO] [230/268] sub-BH670/sub-BH670_ses-20250606T172400_ecephys.nwb: 1 issue
+2026-12-19 12:57:34,591 [    INFO] [231/268] sub-BH670/sub-BH670_ses-20250606T151000_ecephys.nwb: 1 issue
+2026-12-19 12:57:35,053 [    INFO] [232/268] sub-BH670/sub-BH670_ses-20250510T132900_ecephys.nwb: 1 issue
+2026-12-19 12:57:35,353 [    INFO] [233/268] sub-BH670/sub-BH670_ses-20250505T131700_ecephys.nwb: 1 issue
+2026-12-19 12:57:35,391 [    INFO] [234/268] sub-BH670/sub-BH670_ses-20250512T234700_ecephys.nwb: 1 issue
+2026-12-19 12:57:35,455 [    INFO] [235/268] sub-BH670/sub-BH670_ses-20250505T132800_ecephys.nwb: 1 issue
+2026-12-19 12:57:35,797 [    INFO] [236/268] sub-BH643/sub-BH643_ses-20241220T180423_ecephys.nwb: OK
+2026-12-19 12:57:36,165 [    INFO] [237/268] sub-BH643/sub-BH643_ses-20241220T195303_ecephys.nwb: OK
+2026-12-19 12:57:36,520 [    INFO] [238/268] sub-BH643/sub-BH643_ses-20241220T174647_ecephys.nwb: OK
+2026-12-19 12:57:36,715 [    INFO] [239/268] sub-BH643/sub-BH643_ses-20241220T210707_ecephys.nwb: OK
+2026-12-19 12:57:37,211 [    INFO] [240/268] sub-BH643/sub-BH643_ses-20241220T184135_ecephys.nwb: OK
+2026-12-19 12:57:37,394 [    INFO] [241/268] sub-BH643/sub-BH643_ecephys.nwb: OK
+2026-12-19 12:57:37,569 [    INFO] [242/268] sub-BH643/sub-BH643_ses-20241220T192930_ecephys.nwb: OK
+2026-12-19 12:57:37,575 [    INFO] [243/268] sub-BH643/sub-BH643_ses-20241220T182204_ecephys.nwb: OK
+2026-12-19 12:57:37,980 [    INFO] [244/268] sub-BH643/sub-BH643_ses-20241220T185844_ecephys.nwb: OK
+2026-12-19 12:57:38,320 [    INFO] [245/268] sub-BH643/sub-BH643_ses-20241220T212436_ecephys.nwb: OK
+2026-12-19 12:57:38,689 [    INFO] [246/268] sub-BH643/sub-BH643_ses-20241220T214216_ecephys.nwb: OK
+2026-12-19 12:57:38,875 [    INFO] [247/268] sub-BH643/sub-BH643_ses-20241220T201136_ecephys.nwb: OK
+2026-12-19 12:57:39,526 [    INFO] [248/268] sub-BH643/sub-BH643_ses-20241220T204916_ecephys.nwb: OK
+2026-12-19 12:57:39,738 [    INFO] [249/268] sub-BH643/sub-BH643_ses-20241220T203059_ecephys.nwb: OK
+2026-12-19 12:57:39,775 [    INFO] [250/268] sub-BH589/sub-BH589_ses-20240827T162730_ecephys.nwb: OK
+2026-12-19 12:57:39,882 [    INFO] [251/268] sub-BH589/sub-BH589_ses-20240827T171808_ecephys.nwb: OK
+2026-12-19 12:57:40,294 [    INFO] [252/268] sub-BH589/sub-BH589_ses-20241118T201615_ecephys.nwb: OK
+2026-12-19 12:57:40,668 [    INFO] [253/268] sub-BH589/sub-BH589_ses-20240827T180306_ecephys.nwb: OK
+2026-12-19 12:57:40,896 [    INFO] [254/268] sub-BH589/sub-BH589_ses-20240827T160457_ecephys.nwb: OK
+2026-12-19 12:57:41,086 [    INFO] [255/268] sub-BH589/sub-BH589_ses-20240827T165537_ecephys.nwb: OK
+2026-12-19 12:57:41,541 [    INFO] [256/268] sub-BH696/sub-BH696_ses-20250916T181745.nwb: 1 issue
+2026-12-19 12:57:41,869 [    INFO] [257/268] sub-BH696/sub-BH696_ses-20250916T231803.nwb: 1 issue
+2026-12-19 12:57:41,879 [    INFO] [258/268] sub-BH696/sub-BH696_ses-20250914T234024.nwb: 1 issue
+2026-12-19 12:57:42,059 [    INFO] [259/268] sub-BH696/sub-BH696_ses-20250914T223125.nwb: 1 issue
+2026-12-19 12:57:42,406 [    INFO] [260/268] sub-BH696/sub-BH696_ses-20250916T222656.nwb: 1 issue
+2026-12-19 12:57:42,752 [    INFO] [261/268] sub-BH696/sub-BH696_ses-20250916T230312.nwb: 1 issue
+2026-12-19 12:57:42,932 [    INFO] [262/268] sub-BH696/sub-BH696_ses-20250915T200828.nwb: 1 issue
+2026-12-19 12:57:43,102 [    INFO] [263/268] sub-BH696/sub-BH696_ses-20250916T231156.nwb: 1 issue
+2026-12-19 12:57:43,463 [    INFO] [264/268] sub-BH696/sub-BH696_ses-20250915T202444.nwb: 1 issue
+2026-12-19 12:57:43,616 [    INFO] [265/268] sub-BH696/sub-BH696_ses-20250914T222230.nwb: 1 issue
+2026-12-19 12:57:43,718 [    INFO] [266/268] sub-BH696/sub-BH696_ses-20250916T182149.nwb: 1 issue
+2026-12-19 12:57:43,872 [    INFO] [267/268] sub-BH696/sub-BH696_ses-20250915T203119.nwb: 1 issue
+2026-12-19 12:57:44,088 [    INFO] [268/268] sub-BH696/sub-BH696_ses-20250915T201219.nwb: 1 issue
+2026-12-19 12:57:45,250 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 481
+By severity:
+  WARNING: 213
+  INFO: 268
+By validator:
+  dandi: 268
+  nwbinspector: 213
+By standard:
+  DANDI-LAYOUT: 268
+  N/A: 213
+2026-12-19 12:57:45,251 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.56.22Z-3804.log
+2026-12-19 12:57:45,874 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.57.45Z-62256.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
